@@ -44,7 +44,7 @@ API keys
 Keep API keys in the backend .env file, never in frontend JavaScript.
 Future upgrade: SENTINEL 3.0
 
-My next recommended features:
+Its next features:
 
     AI-powered phishing email detection.
 
